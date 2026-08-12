@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /phpmailer/
+
+Sitemap: https://boatsafeontablerock.com/sitemap.xml
